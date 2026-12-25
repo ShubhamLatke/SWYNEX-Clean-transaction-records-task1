@@ -1,0 +1,12 @@
+Validation check,Observed result,Interpretation / action
+Rows in source,525,525
+Rows after exact duplicate removal,500,500
+Exact duplicate rows remaining,0,0
+Unique order IDs,500,500
+Missing unit_price after cleaning,8,10 (retained; requires source confirmation)
+Invalid/missing dates after parsing,10,12 (retained as blank; requires source confirmation)
+Category values after standardization,4,4
+Invalid returned flags (not 0/1),0,0
+Non-positive quantities,0,0
+Non-positive unit costs,0,0
+Price below cost (excluding missing prices),0,Review business meaning; not automatically changed
